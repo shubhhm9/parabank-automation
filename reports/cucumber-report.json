@@ -1,0 +1,399 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "parabank-account-registration-and-login;successfully-register-a-new-account",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Successfully register a new account",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1663836699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the ParaBank homepage",
+            "match": {
+              "location": "step-definitions\\authSteps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2745255300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I click on the \"Register\" link",
+            "match": {
+              "location": "step-definitions\\authSteps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 488624000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I fill in the registration form with valid details",
+            "match": {
+              "location": "step-definitions\\authSteps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1073309699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I submit the registration form",
+            "match": {
+              "location": "step-definitions\\authSteps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1496885800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see a registration success message",
+            "match": {
+              "location": "step-definitions\\authSteps.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3680800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 587353499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auth",
+            "line": 1
+          },
+          {
+            "name": "@signup",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "parabank-account-registration-and-login;successfully-sign-in-with-a-registered-account",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Successfully sign in with a registered account",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 567957800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the ParaBank homepage",
+            "match": {
+              "location": "step-definitions\\authSteps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1649204700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I click on the \"Register\" link",
+            "match": {
+              "location": "step-definitions\\authSteps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1056859800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I fill in the registration form with valid details",
+            "match": {
+              "location": "step-definitions\\authSteps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1085703700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "I submit the registration form",
+            "match": {
+              "location": "step-definitions\\authSteps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1444363699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I log out of the application",
+            "match": {
+              "location": "step-definitions\\authSteps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 638627300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I sign in with the registered credentials",
+            "match": {
+              "location": "step-definitions\\authSteps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1400915100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "I should be logged in successfully",
+            "match": {
+              "location": "step-definitions\\authSteps.js:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38383499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I should see the account balance on the overview page",
+            "match": {
+              "location": "step-definitions\\authSteps.js:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1963483899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 281825199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auth",
+            "line": 1
+          },
+          {
+            "name": "@signin",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "parabank-account-registration-and-login;verify-account-balance-is-displayed-after-login",
+        "keyword": "Scenario",
+        "line": 25,
+        "name": "Verify account balance is displayed after login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 565739999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to the ParaBank homepage",
+            "match": {
+              "location": "step-definitions\\authSteps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2254976800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "I click on the \"Register\" link",
+            "match": {
+              "location": "step-definitions\\authSteps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1020388600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "I fill in the registration form with valid details",
+            "match": {
+              "location": "step-definitions\\authSteps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1076385300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "I submit the registration form",
+            "match": {
+              "location": "step-definitions\\authSteps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1431641499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 29,
+            "name": "I log out of the application",
+            "match": {
+              "location": "step-definitions\\authSteps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1593371900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "I sign in with the registered credentials",
+            "match": {
+              "location": "step-definitions\\authSteps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1382890000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "I should see the account balance on the overview page",
+            "match": {
+              "location": "step-definitions\\authSteps.js:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1576252199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 32,
+            "name": "I print the account balance to the console",
+            "match": {
+              "location": "step-definitions\\authSteps.js:80"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20961100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 323351399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auth",
+            "line": 1
+          },
+          {
+            "name": "@balance",
+            "line": 24
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "parabank-account-registration-and-login",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "ParaBank Account Registration and Login",
+    "tags": [
+      {
+        "name": "@auth",
+        "line": 1
+      }
+    ],
+    "uri": "features\\auth.feature"
+  }
+]
